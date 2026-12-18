@@ -2,7 +2,6 @@
 
 Research data and reproducible Python calculations for the analysis of potential
 used-school-uniform generation and carbon mitigation in mainland China, 2020–2035.
-The release follows the manuscript and Supplementary Materials revised on 17 December 2026.
 
 ## Reproduce the analysis
 
