@@ -1,0 +1,684 @@
+{
+  "functional_unit": "Management of 1 kg of used school uniforms entering the system",
+  "method": "ReCiPe 2016 Midpoint (H) V1.03 / World (2010) H",
+  "order": [
+    "reuse",
+    "mechanical",
+    "chemical",
+    "incineration",
+    "landfill"
+  ],
+  "labels": {
+    "reuse": "Reuse",
+    "mechanical": "Mechanical recycling",
+    "chemical": "Chemical recycling",
+    "incineration": "Incineration",
+    "landfill": "Landfill"
+  },
+  "baseline_factors": {
+    "reuse": -1.3824159,
+    "mechanical": -1.0558875,
+    "chemical": 0.89922996,
+    "incineration": 0.89591434,
+    "landfill": 0.88219053
+  },
+  "impacts": [
+    {
+      "category": "Global warming",
+      "unit": "kg CO2 eq",
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 18
+    },
+    {
+      "category": "Stratospheric ozone depletion",
+      "unit": "kg CFC11 eq",
+      "factors": {
+        "reuse": -1.747542e-06,
+        "mechanical": -3.1893284e-06,
+        "chemical": 5.4823915e-06,
+        "incineration": 1.1732268e-05,
+        "landfill": 1.1681202e-07
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 19
+    },
+    {
+      "category": "Ionizing radiation",
+      "unit": "kBq Co-60 eq",
+      "factors": {
+        "reuse": -0.055067624,
+        "mechanical": -0.049465941,
+        "chemical": -0.0015887296,
+        "incineration": 0.005193307,
+        "landfill": 0.0048668881
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 20
+    },
+    {
+      "category": "Ozone formation, Human health",
+      "unit": "kg NOx eq",
+      "factors": {
+        "reuse": -0.0031024927,
+        "mechanical": -0.0023907206,
+        "chemical": 0.0040148931,
+        "incineration": 0.0036376684,
+        "landfill": 0.00059230847
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 21
+    },
+    {
+      "category": "Fine particulate matter formation",
+      "unit": "kg PM2.5 eq",
+      "factors": {
+        "reuse": -0.0024260457,
+        "mechanical": -0.0018447906,
+        "chemical": 0.0016065512,
+        "incineration": 0.00064539925,
+        "landfill": 0.00024083001
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 22
+    },
+    {
+      "category": "Ozone formation, Terrestrial ecosystems",
+      "unit": "kg NOx eq",
+      "factors": {
+        "reuse": -0.0032155076,
+        "mechanical": -0.002512304,
+        "chemical": 0.0039608118,
+        "incineration": 0.0036565708,
+        "landfill": 0.00060834564
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 23
+    },
+    {
+      "category": "Terrestrial acidification",
+      "unit": "kg SO2 eq",
+      "factors": {
+        "reuse": -0.007787089,
+        "mechanical": -0.0066422192,
+        "chemical": 0.0034904483,
+        "incineration": 0.0018423281,
+        "landfill": 0.00051945214
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 24
+    },
+    {
+      "category": "Freshwater eutrophication",
+      "unit": "kg P eq",
+      "factors": {
+        "reuse": -0.00046724147,
+        "mechanical": -0.00039677527,
+        "chemical": 0.00013243368,
+        "incineration": 3.6948159e-05,
+        "landfill": 4.0873617e-05
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 25
+    },
+    {
+      "category": "Marine eutrophication",
+      "unit": "kg N eq",
+      "factors": {
+        "reuse": -0.00039153963,
+        "mechanical": -0.00051255352,
+        "chemical": 0.00012372695,
+        "incineration": 0.00023407206,
+        "landfill": 0.00051367
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 26
+    },
+    {
+      "category": "Terrestrial ecotoxicity",
+      "unit": "kg 1,4-DCB",
+      "factors": {
+        "reuse": -3.5387685,
+        "mechanical": -3.4551888,
+        "chemical": -1.773416,
+        "incineration": 0.79031613,
+        "landfill": 0.65912457
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 27
+    },
+    {
+      "category": "Freshwater ecotoxicity",
+      "unit": "kg 1,4-DCB",
+      "factors": {
+        "reuse": -0.045285127,
+        "mechanical": -0.035471402,
+        "chemical": 0.040311773,
+        "incineration": 0.019932788,
+        "landfill": 0.43750956
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 28
+    },
+    {
+      "category": "Marine ecotoxicity",
+      "unit": "kg 1,4-DCB",
+      "factors": {
+        "reuse": -0.044137449,
+        "mechanical": -0.031275504,
+        "chemical": 0.048633591,
+        "incineration": 0.026944724,
+        "landfill": 0.57448086
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 29
+    },
+    {
+      "category": "Human carcinogenic toxicity",
+      "unit": "kg 1,4-DCB",
+      "factors": {
+        "reuse": -0.052384178,
+        "mechanical": -0.04200968,
+        "chemical": 0.013025667,
+        "incineration": 0.0094194317,
+        "landfill": 0.020483662
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 30
+    },
+    {
+      "category": "Human non-carcinogenic toxicity",
+      "unit": "kg 1,4-DCB",
+      "factors": {
+        "reuse": -1.0023466,
+        "mechanical": -1.0300898,
+        "chemical": 0.1530108,
+        "incineration": 0.47507269,
+        "landfill": 9.4142088
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 31
+    },
+    {
+      "category": "Land use",
+      "unit": "m2a crop eq",
+      "factors": {
+        "reuse": -1.8118416,
+        "mechanical": -1.917653,
+        "chemical": 0.0056227264,
+        "incineration": 0.0038146449,
+        "landfill": 0.0060661998
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 32
+    },
+    {
+      "category": "Mineral resource scarcity",
+      "unit": "kg Cu eq",
+      "factors": {
+        "reuse": -0.004476786,
+        "mechanical": -0.0047181046,
+        "chemical": -0.00068404633,
+        "incineration": 0.00081043168,
+        "landfill": 0.00039937509
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 33
+    },
+    {
+      "category": "Fossil resource scarcity",
+      "unit": "kg oil eq",
+      "factors": {
+        "reuse": -0.6155426,
+        "mechanical": -0.54139164,
+        "chemical": -0.15335731,
+        "incineration": 0.076226497,
+        "landfill": 0.046393255
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 34
+    },
+    {
+      "category": "Water consumption",
+      "unit": "m3",
+      "factors": {
+        "reuse": -0.43885269,
+        "mechanical": -0.46181034,
+        "chemical": 0.001191275,
+        "incineration": 0.0017737866,
+        "landfill": 0.00072453842
+      },
+      "source_sheet": "01 Characterization results",
+      "source_row": 35
+    }
+  ],
+  "sensitivity_cases": [
+    {
+      "group": "Mechanical substitution",
+      "state": 0.5,
+      "baseline_state": 0.7,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -0.50153818,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "mechanical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A6:B6",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Mechanical substitution",
+      "state": 0.7,
+      "baseline_state": 0.7,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "mechanical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A7:B7",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Mechanical substitution",
+      "state": 0.9,
+      "baseline_state": 0.7,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.6102368,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "mechanical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A8:B8",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Chemical efficiency",
+      "state": 0.78,
+      "baseline_state": 0.991081,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 1.3809999,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "chemical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A13:B13",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Chemical efficiency",
+      "state": 0.9,
+      "baseline_state": 0.991081,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 1.1071126,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "chemical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A14:B14",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Chemical efficiency",
+      "state": 0.991081,
+      "baseline_state": 0.991081,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922995,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "chemical"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A15:B15",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Reuse substitution",
+      "state": 0.725,
+      "baseline_state": 0.8,
+      "factors": {
+        "reuse": -1.2010769,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "reuse"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A20:B20",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Reuse substitution",
+      "state": 0.8,
+      "baseline_state": 0.8,
+      "factors": {
+        "reuse": -1.3824159,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "reuse"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A21:B21",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Reuse substitution",
+      "state": 1.0,
+      "baseline_state": 0.8,
+      "factors": {
+        "reuse": -1.8659866,
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "reuse"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "A22:B22",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Transport distance (km)",
+      "state": 20,
+      "baseline_state": 50,
+      "factors": {
+        "mechanical": -1.1185487,
+        "chemical": 0.83540273,
+        "reuse": -1.4853138,
+        "incineration": 0.8342332,
+        "landfill": 0.82050939
+      },
+      "overrides": [
+        "reuse",
+        "mechanical",
+        "chemical",
+        "incineration",
+        "landfill"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "B27:B31",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Transport distance (km)",
+      "state": 50,
+      "baseline_state": 50,
+      "factors": {
+        "mechanical": -1.0558875,
+        "chemical": 0.89922996,
+        "reuse": -1.3824159,
+        "incineration": 0.89591434,
+        "landfill": 0.88219053
+      },
+      "overrides": [
+        "reuse",
+        "mechanical",
+        "chemical",
+        "incineration",
+        "landfill"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "C27:C31",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    },
+    {
+      "group": "Transport distance (km)",
+      "state": 100,
+      "baseline_state": 50,
+      "factors": {
+        "mechanical": -0.9514522,
+        "chemical": 1.0056086,
+        "reuse": -1.2109194,
+        "incineration": 0.99871625,
+        "landfill": 0.98499243
+      },
+      "overrides": [
+        "reuse",
+        "mechanical",
+        "chemical",
+        "incineration",
+        "landfill"
+      ],
+      "source_sheet": "10 Sensitivity analysis",
+      "source_cells": "D27:D31",
+      "source_file": "source_lcia_sensitivity.xlsx"
+    }
+  ],
+  "sources": [
+    {
+      "role": "Baseline characterized LCIA outputs",
+      "filename": "source_lcia_baseline.xlsx",
+      "sha256": "96abd855706fee6ff830383f34561a04d14047bd743e4d0ea372ae0d26287848"
+    },
+    {
+      "role": "One-factor LCIA sensitivity outputs",
+      "filename": "source_lcia_sensitivity.xlsx",
+      "sha256": "72bbe4dd91b30526e0737099fbd9e39f686848f9c0be42e2282a9e08a4317d05"
+    },
+    {
+      "role": "Historical annual scenario comparison",
+      "filename": "historical_annual_gwp.csv",
+      "sha256": "099cf6678c8077c090ef6127e0081938e5647cd1639d7e8c6a0dffa7a34092d0"
+    }
+  ],
+  "old_national": [
+    {
+      "year": "2020",
+      "total_mass_10kt": "11.386331961",
+      "S0_10kt_CO2eq": "5.562404916133796",
+      "S1_10kt_CO2eq": "5.562404916133796",
+      "S2_10kt_CO2eq": "5.433966271797815",
+      "S3_10kt_CO2eq": "5.656582436020886"
+    },
+    {
+      "year": "2021",
+      "total_mass_10kt": "11.816347804199998",
+      "S0_10kt_CO2eq": "5.772474519621891",
+      "S1_10kt_CO2eq": "5.533398126514057",
+      "S2_10kt_CO2eq": "5.393444409805219",
+      "S3_10kt_CO2eq": "5.636019062812171"
+    },
+    {
+      "year": "2022",
+      "total_mass_10kt": "12.019100793000002",
+      "S0_10kt_CO2eq": "5.871522591075002",
+      "S1_10kt_CO2eq": "5.385165331860173",
+      "S2_10kt_CO2eq": "5.236031377307846",
+      "S3_10kt_CO2eq": "5.494517669260681"
+    },
+    {
+      "year": "2023",
+      "total_mass_10kt": "12.026144688599999",
+      "S0_10kt_CO2eq": "5.87496364651308",
+      "S1_10kt_CO2eq": "5.1450002070174685",
+      "S2_10kt_CO2eq": "4.988996062352169",
+      "S3_10kt_CO2eq": "5.259390105109603"
+    },
+    {
+      "year": "2024",
+      "total_mass_10kt": "12.3522936564",
+      "S0_10kt_CO2eq": "6.034292623403664",
+      "S1_10kt_CO2eq": "5.0346125656006215",
+      "S2_10kt_CO2eq": "4.867410851429419",
+      "S3_10kt_CO2eq": "5.157213071413518"
+    },
+    {
+      "year": "2025",
+      "total_mass_10kt": "12.311188523399998",
+      "S0_10kt_CO2eq": "6.014212109796588",
+      "S1_10kt_CO2eq": "4.768770372714829",
+      "S2_10kt_CO2eq": "4.595181506527921",
+      "S3_10kt_CO2eq": "4.896054251971058"
+    },
+    {
+      "year": "2026",
+      "total_mass_10kt": "12.59129789922598",
+      "S0_10kt_CO2eq": "6.151050011105481",
+      "S1_10kt_CO2eq": "4.622515745099934",
+      "S2_10kt_CO2eq": "4.4378757741602",
+      "S3_10kt_CO2eq": "4.7579028369290945"
+    },
+    {
+      "year": "2027",
+      "total_mass_10kt": "12.330719861040876",
+      "S0_10kt_CO2eq": "6.02375348000118",
+      "S1_10kt_CO2eq": "4.277368848848855",
+      "S2_10kt_CO2eq": "4.089595448258954",
+      "S3_10kt_CO2eq": "4.415053525137266"
+    },
+    {
+      "year": "2028",
+      "total_mass_10kt": "11.93806718894631",
+      "S0_10kt_CO2eq": "5.831936382003971",
+      "S1_10kt_CO2eq": "3.8996235614908277",
+      "S2_10kt_CO2eq": "3.7110964010858143",
+      "S3_10kt_CO2eq": "4.037860931482483"
+    },
+    {
+      "year": "2029",
+      "total_mass_10kt": "11.682826798268158",
+      "S0_10kt_CO2eq": "5.707247376908482",
+      "S1_10kt_CO2eq": "3.579873229951978",
+      "S2_10kt_CO2eq": "3.388787695152386",
+      "S3_10kt_CO2eq": "3.71998652565641"
+    },
+    {
+      "year": "2030",
+      "total_mass_10kt": "10.93927945356251",
+      "S0_10kt_CO2eq": "5.344012630219638",
+      "S1_10kt_CO2eq": "3.1307031387482045",
+      "S2_10kt_CO2eq": "2.945609348951746",
+      "S3_10kt_CO2eq": "3.266422992843935"
+    },
+    {
+      "year": "2031",
+      "total_mass_10kt": "10.258891215203318",
+      "S0_10kt_CO2eq": "5.011632115151957",
+      "S1_10kt_CO2eq": "2.935983404012404",
+      "S2_10kt_CO2eq": "2.762401856690913",
+      "S3_10kt_CO2eq": "2.6566174086695895"
+    },
+    {
+      "year": "2032",
+      "total_mass_10kt": "10.047203572359848",
+      "S0_10kt_CO2eq": "4.908219322580091",
+      "S1_10kt_CO2eq": "2.8754006964677647",
+      "S2_10kt_CO2eq": "2.7054009269254506",
+      "S3_10kt_CO2eq": "2.203545713725963"
+    },
+    {
+      "year": "2033",
+      "total_mass_10kt": "9.33270113482495",
+      "S0_10kt_CO2eq": "4.559173476670584",
+      "S1_10kt_CO2eq": "2.670917847910013",
+      "S2_10kt_CO2eq": "2.513007536777052",
+      "S3_10kt_CO2eq": "1.676909582171964"
+    },
+    {
+      "year": "2034",
+      "total_mass_10kt": "8.395906784816145",
+      "S0_10kt_CO2eq": "4.101534483205151",
+      "S1_10kt_CO2eq": "2.4028174648469367",
+      "S2_10kt_CO2eq": "2.2607578152899146",
+      "S3_10kt_CO2eq": "1.1757863223911422"
+    },
+    {
+      "year": "2035",
+      "total_mass_10kt": "8.093943557429",
+      "S0_10kt_CO2eq": "3.9540206265687097",
+      "S1_10kt_CO2eq": "2.316398864080722",
+      "S2_10kt_CO2eq": "2.1794484649431194",
+      "S3_10kt_CO2eq": "0.8126687767969444"
+    }
+  ],
+  "fixed_feed_kg": {
+    "cotton": 0.3834,
+    "pet": 0.5671,
+    "other": 0.0495
+  },
+  "scenarios": {
+    "S0": {
+      "alpha": [
+        0.22727272727272727,
+        0.7727272727272727,
+        0
+      ],
+      "r": "Constant at 0.20"
+    },
+    "S1": {
+      "alpha": [
+        0.22727272727272727,
+        0.7727272727272727,
+        0
+      ],
+      "r": "0.20 in 2020, +0.01 per year to 0.30 in 2030, then constant"
+    },
+    "S2": {
+      "alpha": [
+        0.4,
+        0.6,
+        0
+      ],
+      "r": "Same as S1"
+    },
+    "S3": {
+      "alpha": [
+        0.4,
+        0.6,
+        0
+      ],
+      "r": "Same as S1 in 2020–2030; 0.32/0.34/0.36/0.38/0.40 in 2031–2035"
+    }
+  },
+  "historical_s3_alpha": [
+    0.4,
+    0.55,
+    0.05
+  ],
+  "scenario_source": "Current scenario definitions in the Supplementary Materials. Historical S3 shares are retained for the archived comparison.",
+  "chemical_export_rounding_note": "The baseline chemical-efficiency case CF is 0.89922995 and baseline characterization CF is 0.89922996. Retain the recorded values (difference 1e-8)."
+}

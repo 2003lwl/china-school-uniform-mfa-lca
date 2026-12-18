@@ -1,0 +1,58 @@
+[
+  {
+    "source_filename": "历史全国年度GWP_原始对照.csv",
+    "archived_input_sha256": "099cf6678c8077c090ef6127e0081938e5647cd1639d7e8c6a0dffa7a34092d0",
+    "source_archive_sha256": "ea96d65898f8d5381e3444d11bb744012912a709be48bb0ff07958050ea4fcb5",
+    "archive_member": "mfa_2025_official_update/S0-S3_年度GWP_2025官方数据更新.csv",
+    "english_source_identifier": "historical_annual_gwp.csv",
+    "extracted_into": "lcia_factors.json: old_national"
+  },
+  {
+    "source_filename": "yearbook_population_2025.json",
+    "archived_input_sha256": "e3cc6e12a689b3f98bf17a5cde0053b9ae82f2f7a797d8e7f20612b240743a95",
+    "english_source_identifier": "yearbook_population_2025.json",
+    "extracted_into": "yearbook_population_2025.json"
+  },
+  {
+    "source_filename": "中国废旧校服研究_数据底表_v1_2025正式数据.xlsx",
+    "archived_input_sha256": "b944277d9f3cdeb27406b461db2967222d91ed4c8cf772f63dddac4e8914fdc2",
+    "original_source_sha256": "1141ac4eddc5816126b296648c38ddf504d9d588256969e8a6cbc8d8526fea27",
+    "english_source_identifier": "source_education_population.xlsx",
+    "extracted_into": "education_population.json",
+    "original_sheet_mapping": {
+      "births": "01_出生人口 (births), columns A, B, D, F, G",
+      "education": "02_教育规模 (education), columns A–J, N–P"
+    }
+  },
+  {
+    "source_filename": "临界替代率联合参数验证.xlsx",
+    "archived_input_sha256": "a661a7a55c46efbd66f2b406e7a01b1601f7379b1209e286dbe22262fe378005",
+    "original_source_sha256": "63fb968c6f58fe73aa9835b8d740dd5190c36b7ad85f8e7a3cb9b7f1e0511756",
+    "english_source_identifier": "source_threshold_exports.xlsx",
+    "extracted_into": "threshold_exports.json",
+    "original_sheet_mapping": {
+      "sheets": "1–4 (source cells recorded per export)"
+    }
+  },
+  {
+    "source_filename": "废旧校服LCA结果核查与敏感性分析(1).xlsx",
+    "archived_input_sha256": "72bbe4dd91b30526e0737099fbd9e39f686848f9c0be42e2282a9e08a4317d05",
+    "original_source_sha256": "1d2625e75d70ff8fe6f6a34dc3a61feb7ba3b7f4bea08cda53613dde347880b6",
+    "english_source_identifier": "source_lcia_sensitivity.xlsx",
+    "extracted_into": "lcia_factors.json: sensitivity_cases",
+    "original_sheet_mapping": {
+      "01 Characterization results": "01特征化结果",
+      "10 Sensitivity analysis": "10敏感性分析"
+    }
+  },
+  {
+    "source_filename": "废旧校服五路径LCA计算结果_基准情景.xlsx(1).xlsx",
+    "archived_input_sha256": "96abd855706fee6ff830383f34561a04d14047bd743e4d0ea372ae0d26287848",
+    "original_source_sha256": "795384c41c73493794b952604af193abb73c5d5c5435aba769b5451d5cd97ff0",
+    "english_source_identifier": "source_lcia_baseline.xlsx",
+    "extracted_into": "lcia_factors.json: impacts",
+    "original_sheet_mapping": {
+      "01 Characterization results": "01特征化结果"
+    }
+  }
+]

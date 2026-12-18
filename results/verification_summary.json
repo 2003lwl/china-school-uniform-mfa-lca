@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "numeric_fields_compared": 3861,
+  "max_absolute_error": 0,
+  "input_and_script_files_unchanged": true,
+  "steps": [
+    {
+      "script": "audit_calibrate.py",
+      "returncode": 0
+    },
+    {
+      "script": "report_retirement.py",
+      "returncode": 0
+    },
+    {
+      "script": "couple_lca.py",
+      "returncode": 0
+    },
+    {
+      "script": "run_joint_checks.py",
+      "returncode": 0
+    },
+    {
+      "script": "validate_thresholds.py",
+      "returncode": 0
+    }
+  ],
+  "scope": "Education-cohort calibration, MFA, retirement-node and per-student indicators, fixed-LCIA annual weighting, S3 circularity contrast, joint tests and path-export comparison. No SimaPro solve.",
+  "comparison_rule": "Compare the documented scientific numeric fields; descriptive file-path metadata may differ.",
+  "source_lcia_reextraction_matches": true
+}

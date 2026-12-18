@@ -1,0 +1,46 @@
+[
+  {
+    "path": "mechanical",
+    "substitution_rate": 0.8,
+    "source_sheet": "1",
+    "source_cell": "C46",
+    "product": "1 p PS04 Mechanical recycling pathway, CN (of project Waste school uniform recycling pathways LCA_Sensitivity)",
+    "method": "ReCiPe 2016 Midpoint (H) V1.03 / World (2010) H",
+    "unit": "kg CO2 eq per 1 p (1 kg feed)",
+    "simapro_export_GWP": -1.3330622,
+    "parameter_mapping": "author-supplied mapping 2026-11-23"
+  },
+  {
+    "path": "mechanical",
+    "substitution_rate": 0.84,
+    "source_sheet": "2",
+    "source_cell": "C14",
+    "product": "1 p PS04 Mechanical recycling pathway, CN (of project Waste school uniform recycling pathways LCA_Sensitivity)",
+    "method": "ReCiPe 2016 Midpoint (H) V1.03 / World (2010) H",
+    "unit": "kg CO2 eq per 1 p (1 kg feed)",
+    "simapro_export_GWP": -1.443932,
+    "parameter_mapping": "author-supplied mapping 2026-11-23"
+  },
+  {
+    "path": "reuse",
+    "substitution_rate": 0.875,
+    "source_sheet": "3",
+    "source_cell": "C26",
+    "product": "1 p PS06 Reuse pathway, CN (of project Waste school uniform recycling pathways LCA_Sensitivity)",
+    "method": "ReCiPe 2016 Midpoint (H) V1.03 / World (2010) H",
+    "unit": "kg CO2 eq per 1 p (1 kg feed)",
+    "simapro_export_GWP": -1.5637549,
+    "parameter_mapping": "author-supplied mapping 2026-11-23"
+  },
+  {
+    "path": "reuse",
+    "substitution_rate": 0.915,
+    "source_sheet": "4",
+    "source_cell": "C14",
+    "product": "1 p PS06 Reuse pathway, CN (of project Waste school uniform recycling pathways LCA_Sensitivity)",
+    "method": "ReCiPe 2016 Midpoint (H) V1.03 / World (2010) H",
+    "unit": "kg CO2 eq per 1 p (1 kg feed)",
+    "simapro_export_GWP": -1.660469,
+    "parameter_mapping": "author-supplied mapping 2026-11-23"
+  }
+]

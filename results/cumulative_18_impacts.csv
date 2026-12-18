@@ -1,0 +1,73 @@
+﻿scenario,category,unit,value
+S0,Global warming,kg CO2 eq,862708536.3339605
+S1,Global warming,kg CO2 eq,638755007.6482698
+S2,Global warming,kg CO2 eq,612591746.8031492
+S3,Global warming,kg CO2 eq,558678591.0925417
+S0,Stratospheric ozone depletion,kg CFC11 eq,12282.398653545437
+S1,Stratospheric ozone depletion,kg CFC11 eq,10924.153090718504
+S2,Stratospheric ozone depletion,kg CFC11 eq,11039.67698899549
+S3,Stratospheric ozone depletion,kg CFC11 eq,10728.025064550457
+S0,Ionizing radiation,kBq Co-60 eq,-10676029.693421125
+S1,Ionizing radiation,kBq Co-60 eq,-16859900.47854397
+S2,Ionizing radiation,kBq Co-60 eq,-17308738.29326599
+S3,Ionizing radiation,kBq Co-60 eq,-18782114.81857747
+S0,"Ozone formation, Human health",kg NOx eq,3377220.906080113
+S1,"Ozone formation, Human health",kg NOx eq,2759456.342406425
+S2,"Ozone formation, Human health",kg NOx eq,2702425.226232214
+S3,"Ozone formation, Human health",kg NOx eq,2554554.5231792917
+S0,Fine particulate matter formation,kg PM2.5 eq,99264.77812386995
+S1,Fine particulate matter formation,kg PM2.5 eq,-182037.9805770087
+S2,Fine particulate matter formation,kg PM2.5 eq,-228611.35305810565
+S3,Fine particulate matter formation,kg PM2.5 eq,-297096.5924976101
+S0,"Ozone formation, Terrestrial ecosystems",kg NOx eq,3360861.3794126143
+S1,"Ozone formation, Terrestrial ecosystems",kg NOx eq,2727825.5665878374
+S2,"Ozone formation, Terrestrial ecosystems",kg NOx eq,2671481.0060104793
+S3,"Ozone formation, Terrestrial ecosystems",kg NOx eq,2520072.0677235327
+S0,Terrestrial acidification,kg SO2 eq,-208881.75483326314
+S1,Terrestrial acidification,kg SO2 eq,-1147543.303905345
+S2,Terrestrial acidification,kg SO2 eq,-1239276.6024824397
+S3,Terrestrial acidification,kg SO2 eq,-1464242.2966118825
+S0,Freshwater eutrophication,kg P eq,-92486.86088527719
+S1,Freshwater eutrophication,kg P eq,-142354.86575871555
+S2,Freshwater eutrophication,kg P eq,-148001.00732362823
+S3,Freshwater eutrophication,kg P eq,-159995.87494678516
+S0,Marine eutrophication,kg N eq,238377.46838455
+S1,Marine eutrophication,kg N eq,152588.83999112423
+S2,Marine eutrophication,kg N eq,162285.1419665503
+S3,Marine eutrophication,kg N eq,142734.88790374703
+S0,Terrestrial ecotoxicity,"kg 1,4-DCB",-147590890.80863106
+S1,Terrestrial ecotoxicity,"kg 1,4-DCB",-616719891.4055182
+S2,Terrestrial ecotoxicity,"kg 1,4-DCB",-623416759.0974462
+S3,Terrestrial ecotoxicity,"kg 1,4-DCB",-733663369.6261103
+S0,Freshwater ecotoxicity,"kg 1,4-DCB",132833621.61324781
+S1,Freshwater ecotoxicity,"kg 1,4-DCB",117209875.7120284
+S2,Freshwater ecotoxicity,"kg 1,4-DCB",116423545.80309162
+S3,Freshwater ecotoxicity,"kg 1,4-DCB",112720442.73080547
+S0,Marine ecotoxicity,"kg 1,4-DCB",180698113.8660816
+S1,Marine ecotoxicity,"kg 1,4-DCB",161808966.18030283
+S2,Marine ecotoxicity,"kg 1,4-DCB",160778396.0307826
+S3,Marine ecotoxicity,"kg 1,4-DCB",156296870.2951153
+S0,Human carcinogenic toxicity,"kg 1,4-DCB",763464.3670471658
+S1,Human carcinogenic toxicity,"kg 1,4-DCB",-5435097.530015541
+S2,Human carcinogenic toxicity,"kg 1,4-DCB",-6266359.672332047
+S3,Human carcinogenic toxicity,"kg 1,4-DCB",-7764548.486877144
+S0,Human non-carcinogenic toxicity,"kg 1,4-DCB",2835389287.4810443
+S1,Human non-carcinogenic toxicity,"kg 1,4-DCB",2471589459.937144
+S2,Human non-carcinogenic toxicity,"kg 1,4-DCB",2473812398.51853
+S3,Human non-carcinogenic toxicity,"kg 1,4-DCB",2388732885.6121173
+S0,Land use,m2a crop eq,-662787555.7630253
+S1,Land use,m2a crop eq,-872860886.1574447
+S2,Land use,m2a crop eq,-864382691.7382537
+S3,Land use,m2a crop eq,-913109118.303712
+S0,Mineral resource scarcity,kg Cu eq,-618225.880883023
+S1,Mineral resource scarcity,kg Cu eq,-1215003.413686551
+S2,Mineral resource scarcity,kg Cu eq,-1195667.633158489
+S3,Mineral resource scarcity,kg Cu eq,-1334355.349697181
+S0,Fossil resource scarcity,kg oil eq,-97907503.91193311
+S1,Fossil resource scarcity,kg oil eq,-167475983.50915825
+S2,Fossil resource scarcity,kg oil eq,-173417368.4190041
+S3,Fossil resource scarcity,kg oil eq,-190042685.32759544
+S0,Water consumption,m3,-159057044.632146
+S1,Water consumption,m3,-209769945.6678469
+S2,Water consumption,m3,-207930451.81266925
+S3,Water consumption,m3,-219704868.03938252

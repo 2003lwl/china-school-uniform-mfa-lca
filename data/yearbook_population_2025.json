@@ -1,0 +1,196 @@
+{
+  "population_source": "https://www.stats.gov.cn/sj/ndsj/2025/html/C02-01.jpg",
+  "rate_source": "https://www.stats.gov.cn/sj/ndsj/2025/html/C02-02.jpg",
+  "method_source": "https://www.stats.gov.cn/sj/ndsj/2025/html/zb02.pdf",
+  "version": "2025 yearbook reconciliation. Use the later official compilation for 2009 and official revisions for 2016 and 2017. Derive 2000 and 2011–2014 counts from Tables 2-1 and 2-2 of the 2025 yearbook (the 2000 value is unchanged). Retain other direct counts consistent with published precision. Derived estimates are grade B. Use the official 2025 statistical bulletin for 2025.",
+  "rows": [
+    {
+      "year": 2000,
+      "population_previous": 125786,
+      "population_current": 126743,
+      "birth_rate_per_mille": 14.03
+    },
+    {
+      "year": 2001,
+      "population_previous": 126743,
+      "population_current": 127627,
+      "birth_rate_per_mille": 13.38
+    },
+    {
+      "year": 2002,
+      "population_previous": 127627,
+      "population_current": 128453,
+      "birth_rate_per_mille": 12.86
+    },
+    {
+      "year": 2003,
+      "population_previous": 128453,
+      "population_current": 129227,
+      "birth_rate_per_mille": 12.41
+    },
+    {
+      "year": 2004,
+      "population_previous": 129227,
+      "population_current": 129988,
+      "birth_rate_per_mille": 12.29
+    },
+    {
+      "year": 2005,
+      "population_previous": 129988,
+      "population_current": 130756,
+      "birth_rate_per_mille": 12.4
+    },
+    {
+      "year": 2006,
+      "population_previous": 130756,
+      "population_current": 131448,
+      "birth_rate_per_mille": 12.09
+    },
+    {
+      "year": 2007,
+      "population_previous": 131448,
+      "population_current": 132129,
+      "birth_rate_per_mille": 12.1
+    },
+    {
+      "year": 2008,
+      "population_previous": 132129,
+      "population_current": 132802,
+      "birth_rate_per_mille": 12.14
+    },
+    {
+      "year": 2009,
+      "population_previous": 132802,
+      "population_current": 133450,
+      "birth_rate_per_mille": 11.95
+    },
+    {
+      "year": 2010,
+      "population_previous": 133450,
+      "population_current": 134091,
+      "birth_rate_per_mille": 11.9
+    },
+    {
+      "year": 2011,
+      "population_previous": 134091,
+      "population_current": 134916,
+      "birth_rate_per_mille": 13.27
+    },
+    {
+      "year": 2012,
+      "population_previous": 134916,
+      "population_current": 135922,
+      "birth_rate_per_mille": 14.57
+    },
+    {
+      "year": 2013,
+      "population_previous": 135922,
+      "population_current": 136726,
+      "birth_rate_per_mille": 13.03
+    },
+    {
+      "year": 2014,
+      "population_previous": 136726,
+      "population_current": 137646,
+      "birth_rate_per_mille": 13.83
+    },
+    {
+      "year": 2015,
+      "population_previous": 137646,
+      "population_current": 138326,
+      "birth_rate_per_mille": 11.99
+    },
+    {
+      "year": 2016,
+      "population_previous": 138326,
+      "population_current": 139232,
+      "birth_rate_per_mille": 13.57
+    },
+    {
+      "year": 2017,
+      "population_previous": 139232,
+      "population_current": 140011,
+      "birth_rate_per_mille": 12.64
+    },
+    {
+      "year": 2018,
+      "population_previous": 140011,
+      "population_current": 140541,
+      "birth_rate_per_mille": 10.86
+    },
+    {
+      "year": 2019,
+      "population_previous": 140541,
+      "population_current": 141008,
+      "birth_rate_per_mille": 10.41
+    },
+    {
+      "year": 2020,
+      "population_previous": 141008,
+      "population_current": 141212,
+      "birth_rate_per_mille": 8.52
+    },
+    {
+      "year": 2021,
+      "population_previous": 141212,
+      "population_current": 141260,
+      "birth_rate_per_mille": 7.52
+    },
+    {
+      "year": 2022,
+      "population_previous": 141260,
+      "population_current": 141175,
+      "birth_rate_per_mille": 6.77
+    },
+    {
+      "year": 2023,
+      "population_previous": 141175,
+      "population_current": 140967,
+      "birth_rate_per_mille": 6.39
+    },
+    {
+      "year": 2024,
+      "population_previous": 140967,
+      "population_current": 140828,
+      "birth_rate_per_mille": 6.77
+    }
+  ],
+  "education_corrections": [
+    {
+      "year": 2018,
+      "field": "p_enr",
+      "old": 10339.26,
+      "new": 10339.25,
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/201907/t20190724_392041.html",
+      "reason": "Use the value directly reported in the corresponding annual bulletin; the prior back-calculation from the following year differed by 0.01 (10,000 persons)."
+    }
+  ],
+  "reconstruct_years": [
+    2000,
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "birth_overrides": [
+    {
+      "year": 2009,
+      "value": 1591,
+      "grade": "A (later official compilation)",
+      "url": "https://www.stats.gov.cn/zt_18555/ztfx/kxfzcjhh/202303/t20230301_1920337.html",
+      "reason": "2009 count from the later official population-change table for 2002–2011; original 2009 bulletin reported 1615."
+    },
+    {
+      "year": 2016,
+      "value": 1883,
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896489.html",
+      "reason": "Post-census revised count described by the National Bureau of Statistics on 17 May 2021."
+    },
+    {
+      "year": 2017,
+      "value": 1765,
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896489.html",
+      "reason": "Post-census revised count described by the National Bureau of Statistics on 17 May 2021."
+    }
+  ]
+}
